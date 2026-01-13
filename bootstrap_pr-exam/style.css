@@ -1,0 +1,307 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.container1 {
+  background-color: rgb(20, 18, 18);
+}
+
+/* navbar */
+
+.navbar {
+  background-color: rgba(8, 0, 0, 0.479);
+  color: black;
+  display: flex;
+  height: 12vh;
+  border: 1px solid rgb(15, 1, 1);
+  font-family:  'Bebas Neue', sans-serif; 
+  text-transform: uppercase;
+  font-weight: 200;
+  font-size: 22px;
+ 
+  column-gap: 25rem;
+  justify-content: center;
+  padding-top: 24px;
+}
+
+/* .left{
+    margin: 25px;
+    padding-left: 10rem;
+} */
+
+.right ul {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  color: white;
+
+  /* padding-left: 45rem;
+   margin: 25px; */
+}
+.right ul :hover {
+  background-color: rgba(247, 247, 248, 0.342);
+}
+
+.right ul li {
+  text-decoration: none;
+  list-style: none;
+}
+.banner {
+  width: 100%;
+  height: 70vh;
+}
+.carousel-caption {
+  bottom: 3%;
+}
+.carousel-item{
+    width: 100%;
+}
+.img{
+    width: 100%;
+}
+
+.small-text {
+  
+  display: inline-block;
+  /* padding: 8px 16px; */
+  border-radius: 20px;
+  font-size: 20px;
+  color: #f5f4f4;
+font-family:  'Bebas Neue', sans-serif; 
+
+}
+.specialities-section {
+  padding: 70px 0;
+  background: white;
+}
+
+.section-title {
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: black;
+ font-family:  'Bebas Neue', sans-serif; 
+
+  
+}
+
+.title-line {
+  width: 80px;
+  height: 3px;
+  background: #f05a28;
+  margin: 10px auto 0;
+}
+
+.special-box h5 {
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+.special-box p {
+  font-size: 14px;
+  color: #797676;
+  line-height: 1.6;
+}
+
+.icon-circle {
+  width: 90px;
+  height: 90px;
+  border: 3px solid #f05a28;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+.icon-circle i {
+  font-size: 36px;
+  color: #f05a28;
+}
+.icon-circle:hover{
+    background-color: black;
+}
+.hot-deal {
+  height: 90vh;
+  opacity: 100%;
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("./asset/paralax.jpg")
+    
+}
+
+.hot-deal h1 {
+  letter-spacing: 2px;
+}
+
+.hot-deal p {
+  max-width: 800px;
+  margin: auto;
+}
+
+.hot-deal .btn {
+  transition: all 0.3s ease;
+}
+
+.hot-deal .btn:hover {
+  background-color: #ff6a00;
+  color: #dfdddd;
+  transform: translateY(-3px);
+}
+.fw-bold{
+    font-family:  'Bebas Neue', sans-serif; 
+
+}
+body {
+  background-color: #f5f2f2;
+}
+
+.food-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 40px;
+  letter-spacing: 2px;
+}
+
+.title-line {
+  width: 80px;
+  height: 3px;
+  background-color: #ff5a00;
+  margin: 10px auto;
+}
+.food-section{
+    background-color: white;
+}
+
+.food-menu .nav-link {
+  color: #f8f7f7;
+  font-weight: 500;
+  margin: 0 10px;
+  position: relative;
+}
+
+.food-menu .nav-link.active {
+  color: #ff5a00;
+}
+
+.food-menu .nav-link.active::after {
+  width: 100%;
+  height: 2px;
+  background-color: #ff5a00;
+  position: absolute;
+  bottom: -5px;
+  
+}
+
+.food-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.food-img:hover {
+  transform: scale(1.08);
+}
+.txt1{
+    color: #ff5a00;
+}
+.txt2{
+    color: grey;
+}
+.kitchen{
+    gap: 3%;
+}
+.section-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 38px;
+  letter-spacing: 2px;
+  color: rgb(10, 0, 0);
+}
+.section1-title{
+    color: white;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.menu-item {
+  border-bottom: 1px dashed #ccc;
+  padding-bottom: 15px;
+}
+.menu-section{
+    background-color: rgb(10, 0, 0);
+}
+
+.menu-item h5 {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+}
+
+.menu-item span {
+  color: #ff5a00;
+}
+
+.menu-item p {
+  margin: 0;
+  color: #666;
+}
+
+.feedback-section {
+  background-color: #f8f9fa;
+}
+
+.feedback-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.08);
+}
+
+.feedback-box p {
+  font-style: italic;
+}
+
+.feedback-box h6 {
+  margin-top: 15px;
+  color: #ff5a00;
+}
+
+.footer-section {
+  background: #111;
+  color: #ccc;
+}
+
+.footer-section h5 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #ff5a00;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding-top: 15px;
+  font-size: 14px;
+}
+
+
+
+
+
+
